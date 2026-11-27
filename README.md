@@ -116,11 +116,43 @@ brain_registration/metadata/
 
 ### 6. Download pretrained model weights
 
-Large model weights are not included in the GitHub repository.
+The pretrained GPS-seq model weights (approximately 2.58 GB) are available on [Hugging Face](https://huggingface.co/qxd-huaji/GPS-seq).
 
-**Download:** `TODO: ADD MODEL-WEIGHTS URL`
+Install the Hugging Face Hub client:
 
-Place the downloaded files at the paths required by `brain_registration/initialize_models.py`. Keep the expected filenames unchanged.
+```bash
+python -m pip install huggingface_hub
+```
+
+Run the following Python code from the GPSseq repository root to automatically download all five weight files to their required directories:
+
+```python
+from pathlib import Path
+from huggingface_hub import hf_hub_download
+
+repo_id = "qxd-huaji/GPS-seq"
+metadata_dir = Path("brain_registration/metadata")
+
+weights = {
+    "genG_bright_field_1_7.weights.h5": "genG_weight",
+    "genG_dark_field_1_9.weights.h5": "genG_weight",
+    "ConvNext.weights.h5": "ConvNext_weight",
+    "model_aff0.7-0.3.weights.h5": "affine_weight",
+    "vxm_model.weights.h5": "vxm_weight",
+}
+
+for filename, folder in weights.items():
+    hf_hub_download(
+        repo_id=repo_id,
+        filename=filename,
+        local_dir=metadata_dir / folder,
+    )
+
+print("All pretrained model weights downloaded successfully.")
+```
+
+The weight files are automatically placed in their corresponding subdirectories under `brain_registration/metadata/`. No manual relocation is required.
+
 
 ### 7. Run GPSseq
 
