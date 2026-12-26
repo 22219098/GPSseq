@@ -1,0 +1,6 @@
+tensorflow==2.16.1
+keras==3.9.0
+numpy==1.26.4
+pandas==2.0.3
+scikit-image
+Pillow

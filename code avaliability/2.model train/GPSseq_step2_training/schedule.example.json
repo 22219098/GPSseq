@@ -1,0 +1,7 @@
+[
+  {"stage": "head", "epochs": 1, "learning_rate": 0.0005},
+  {"stage": "norm", "epochs": 1, "learning_rate": 0.0001},
+  {"stage": "tail", "tail_layers": 10, "epochs": 1, "learning_rate": 0.0001},
+  {"stage": "tail", "tail_layers": 30, "epochs": 1, "learning_rate": 0.0001},
+  {"stage": "full", "epochs": 1, "learning_rate": 0.0001}
+]
