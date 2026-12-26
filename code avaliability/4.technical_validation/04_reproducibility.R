@@ -1,0 +1,15 @@
+source('common.R')
+a <- commandArgs(TRUE); stopifnot(length(a)==3)
+m <- read_counts(a[1]); d <- metadata(a[2],m); x <- logcpm(m)
+check_pilot(d)
+res <- do.call(rbind,lapply(unique(d$ROI),function(r){
+ s <- d$sample[d$ROI==r]; pairs <- combn(s,2)
+ data.frame(ROI=r,sample1=pairs[1,],sample2=pairs[2,],correlation=apply(pairs,2,function(z) cor(x[,z[1]],x[,z[2]],method='spearman')))
+}))
+if(any(!is.finite(res$correlation))) stop('Undefined correlation')
+dir.create(a[3],recursive=TRUE,showWarnings=FALSE)
+write.csv(res,file.path(a[3],'pairwise.csv'),row.names=FALSE)
+wide <- do.call(rbind,lapply(split(res,res$ROI),function(z) data.frame(ROI=z$ROI[1],corr1=z$correlation[1],corr2=z$correlation[2],corr3=z$correlation[3],corr_mean=mean(z$correlation))))
+write.csv(wide,file.path(a[3],'within_corr.csv'),row.names=FALSE)
+write.csv(data.frame(n_roi=nrow(wide),mean_spearman=mean(wide$corr_mean)),
+          file.path(a[3],'overall.csv'),row.names=FALSE)

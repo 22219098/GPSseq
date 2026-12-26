@@ -1,0 +1,5 @@
+source('common.R')
+a <- commandArgs(TRUE); stopifnot(length(a)==3)
+m <- read_counts(a[1]); d <- metadata(a[2],m)
+check_pilot(d)
+write.csv(t(rowsum(t(m),d$ROI,reorder=FALSE)),a[3])
