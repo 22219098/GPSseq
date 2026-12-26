@@ -206,3 +206,9 @@ Full publication details and DOI will be added when available.
 ## Contact
 
 For questions, use the contact information associated with the manuscript or open an issue in this repository.
+
+## License
+
+The original GPS-seq source code developed for this study is released under the MIT License. See the `LICENSE` file for the full license text.
+
+Third-party components, pretrained model weights, Allen Brain Atlas data, and other external resources retain their respective licenses and usage conditions. See `third_party/SOURCE_INFORMATION.md` for third-party component information.
