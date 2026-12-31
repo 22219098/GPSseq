@@ -1,0 +1,27 @@
+go,term
+GO:0050804,modulation of chemical synaptic transmission
+GO:0050803,regulation of synapse structure or activity
+GO:0050808,synapse organization
+GO:0007611,learning or memory
+GO:0007626,locomotory behavior
+GO:0007215,glutamate receptor signaling pathway
+GO:0048667,cell morphogenesis involved in neuron differentiation
+GO:0010975,regulation of neuron projection development
+GO:0051960,regulation of nervous system development
+GO:0031102,neuron projection regeneration
+GO:0051656,establishment of organelle localization
+GO:0010970,transport along microtubule
+GO:0007018,microtubule-based movement
+GO:0060627,regulation of vesicle-mediated transport
+GO:0030029,actin filament-based process
+GO:0006119,oxidative phosphorylation
+GO:0009083,branched-chain amino acid catabolic process
+GO:1901137,carbohydrate derivative biosynthetic process
+GO:1901293,nucleoside phosphate biosynthetic process
+GO:0006644,phospholipid metabolic process
+GO:2000765,regulation of cytoplasmic translation
+GO:0010498,proteasomal protein catabolic process
+GO:1901526,positive regulation of mitophagy
+GO:0031396,regulation of protein ubiquitination
+GO:1990090,cellular response to nerve growth factor stimulus
+GO:0060261,positive regulation of transcription initiation by RNA polymerase II

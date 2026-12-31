@@ -1,0 +1,21 @@
+Compound,Label,Tier,Systemic safety,Severe neurotoxicity safety,Cardiovascular safety,Feasibility of repeated administration,Disease-related pathway relevance,Plausibility of therapeutic direction,Pharmacological specificity,Behavioral interpretability,Predicted BBB permeability
+CISPLATIN,Cisplatin,D,0.0,0.0,0.5,0.0,0.0,0.0,0.0,0.0,0.0608
+DOXORUBICIN HYDROCHLORIDE,Doxorubicin,D,0.0,0.5,0.0,0.0,0.0,0.0,0.5,0.0,0.0949
+HALOPERIDOL DECANOATE,Haloperidol,C,1.0,0.5,0.5,1.0,1.0,1.0,1.0,0.5,0.9431
+DAUNORUBICIN LIPOSOMAL,Daunorubicin,D,0.0,0.5,0.5,0.0,0.0,0.0,0.5,0.0,0.072641775
+CLOZAPINE,Clozapine,C,0.5,0.5,0.5,0.5,1.0,1.0,1.0,0.5,0.9489
+TOPIRAMATE,Topiramate,B,0.5,0.5,1.0,0.5,1.0,0.5,1.0,0.5,0.893
+QUERCETIN,Quercetin,A,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,0.639
+CYCLOSPORINE,Cyclosporine,D,0.0,0.5,0.5,0.0,0.5,0.0,1.0,0.5,0.3015
+GEFITINIB,Gefitinib,D,0.0,0.5,0.5,0.0,0.5,0.5,0.5,0.5,0.0446
+DASATINIB ANHYDROUS,Dasatinib,D,0.0,0.5,0.0,0.0,0.5,0.0,0.0,0.5,0.815383
+MELATONIN,Melatonin,A,1.0,1.0,1.0,1.0,1.0,0.5,1.0,0.5,0.9035
+CAFFEINE,Caffeine,D,1.0,0.5,0.5,1.0,0.5,0.0,1.0,0.0,0.9073
+CURCUMIN,Curcumin,A,1.0,1.0,1.0,1.0,1.0,0.5,0.5,1.0,0.7296
+PERAMPANEL,Perampanel,B,0.5,0.0,0.5,0.5,1.0,0.5,1.0,0.0,0.1032
+PHENOBARBITAL,Phenobarbital,D,0.5,0.5,0.5,0.5,0.5,0.0,1.0,0.0,0.9256
+BORTEZOMIB,Bortezomib,D,0.0,0.5,1.0,0.0,1.0,0.0,1.0,1.0,0.6583
+SORAFENIB,Sorafenib,D,0.0,1.0,0.5,0.0,0.5,0.5,0.0,1.0,0.8482
+TRETINOIN,Tretinoin,B,0.5,1.0,1.0,0.5,1.0,0.5,1.0,0.5,0.8473
+METHYLPHENIDATE HYDROCHLORIDE,Methylphenidate,D,0.5,0.5,0.5,1.0,1.0,0.0,1.0,0.0,0.825385566
+DEHYDRATED ALCOHOL,Ethanol,D,0.0,0.5,0.5,0.0,0.5,0.0,0.0,0.0,0.885499894
